@@ -29,13 +29,13 @@ Activate it with `source .venv/bin/activate` (Linux/macOS) or `.\.venv\Scripts\A
 python -m pip install -r requirements.txt
 ```
 
-The empirical study uses Deribit BTC option snapshots collected from 26 May to 1 June 2026. The original CSV is stored with Git LFS. With Git LFS installed, run `git lfs pull` from the repository root to download the dataset to this path.
+The empirical study uses Deribit BTC option snapshots collected from 26 May to 1 June 2026. The original CSV is not included in the repository. To reproduce the reported results, obtain the original dataset and place it at:
 
 ```text
 data/raw/btc_options_snapshots_5d.csv
 ```
 
-An alternative location can be passed to the runner using `--raw-csv`. Generated outputs are excluded from version control. The notebooks require the corresponding data or generated experiment outputs to be rerun.
+An alternative location can be passed to the runner using `--raw-csv`. Generated outputs are also excluded from version control. The notebooks require the corresponding data or generated experiment outputs to be rerun.
 
 ## Main experiment
 
