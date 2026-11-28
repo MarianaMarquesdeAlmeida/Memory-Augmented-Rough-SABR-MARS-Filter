@@ -1,5 +1,4 @@
 * text=auto
-
 *.ipynb text eol=lf
 *.md text eol=lf
 *.py text eol=lf
@@ -8,3 +7,4 @@
 *.json text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
+data/raw/btc_options_snapshots_5d.csv filter=lfs diff=lfs merge=lfs -text
